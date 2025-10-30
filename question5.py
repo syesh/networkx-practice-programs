@@ -2,7 +2,6 @@ import time
 
 print("--- Question 5: Stop-and-Wait ARQ Simulation ---")
 print("Name: Swasthik Yesh ")
-print("USN: 4MW23CS171\n")
 print("Simulation starting... (Frame 3 will be lost, ACK for Frame 4 will be lost)\n")
 
 current_frame_num = 1
