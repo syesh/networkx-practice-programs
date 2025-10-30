@@ -2,7 +2,6 @@ import networkx as nx
 
 print("\n--- Question 4: Link Failure Simulation ---")
 print("Name: Swasthik Yesh")
-print("USN: 4MW23CS171\n")
 
 G_fail = nx.Graph() 
 G_fail.add_edges_from([
