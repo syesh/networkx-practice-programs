@@ -2,7 +2,6 @@ import networkx as nx
 
 print("\n ---- Question 3: Bellman-Ford Shortest Path Tree ----")
 print("Name: Swasthik Yesh")
-print("USN: 4MW23CS171 \n")
 
 G_network = nx.DiGraph() 
 G_network.add_edges_from([
