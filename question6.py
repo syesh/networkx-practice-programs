@@ -3,7 +3,6 @@ import os
 
 print("\n--- Question 6: Sliding Window Protocol (Text Animation) ---")
 print("Name: Swasthik Yesh")
-print("USN: 4MW23CS171\n")
 WINDOW_SIZE = 4
 TOTAL_FRAMES = 10
 
