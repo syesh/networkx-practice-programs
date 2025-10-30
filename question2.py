@@ -1,6 +1,5 @@
 print("\n----- Question 2 : Topology ----")
 print("Name: Swasthik Yesh")
-print("USN: 4MW23CS171")
 
 import networkx as nx
 import matplotlib.pyplot as plt
